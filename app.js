@@ -1,10 +1,11 @@
+const SPACE_DOWNLOAD_URL = "https://play.google.com/store/apps/details?id=com.tailcrash.play&hl=ko";
 const games = {
   space: {
     title: '스페이스 가디언즈',
-    meta: 'SPACE GUARDIANS / 개발 중',
+    meta: 'SPACE GUARDIANS / 정식 출시 · 2026.12.02',
     image: 'assets/space-guardians.png?v=20261106v32',
     description: '귀여운 가디언과 함께하는 우주 액션. 드론과 원거리 무기를 강화하고, 쏟아지는 적과 보스의 공격에 맞서 나만의 전투를 펼쳐보세요.',
-    note: '현재 개발 및 내부 테스트 중입니다. 정식 출시 일정은 추후 안내합니다.'
+    note: '2026년 12월 2일 정식 출시. 출시 기념 이벤트가 진행 중입니다.'
   },
   sword: {
     title: '초검행',
@@ -269,7 +270,10 @@ let lastTrigger;
 let dialogCanvas = null;
 
 document.querySelectorAll('[data-game]').forEach(button =>
-  button.addEventListener('click', () => {
+  button.addEventListener('click', event => {
+    if (button.dataset.game === 'space') return;
+    event.preventDefault();
+    document.querySelector('#dialog-download').hidden = true;
     lastTrigger = button;
     const key = button.dataset.game;
     if (key === 'studio') {
@@ -363,10 +367,10 @@ const heroSlidesData = [
     edition: "03 / SPACE GUARDIANS · COSMIC ACTION",
     index: "03",
     title: "SPACE GUARDIANS",
-    tag: "SPACE ACTION · 개발 중",
-    subcopy: "작은 가디언의 커다란 우주 전투.<br>드론과 함께 쏟아지는 우주의 위협에 맞서세요.",
+    tag: "2026.12.02 정식 출시 · 출시 이벤트",
+    subcopy: "스페이스 가디언즈, 지금 정식 출시!<br>접속 시 500샤드 · 12월 로그인 시 고양이 파일럿 지급.",
     quickGame: "space",
-    quickLabel: "스페이스 가디언즈 보기"
+    quickLabel: "스페이스 가디언즈 다운로드"
   }
 ];
 
@@ -408,6 +412,7 @@ function setHeroSlide(idx) {
     if (heroSubcopy) heroSubcopy.innerHTML = d.subcopy;
     if (heroQuickBtn) {
       heroQuickBtn.dataset.game = d.quickGame;
+      heroQuickBtn.href = d.quickGame === "space" ? SPACE_DOWNLOAD_URL : d.quickGame === "studio" ? "#studio" : "#games";
       heroQuickBtn.innerHTML = `${d.quickLabel} <span>+</span>`;
     }
   }
@@ -428,6 +433,7 @@ if (tabEls.length) {
       restartHeroTimer();
     });
   });
+  setHeroSlide(2);
   restartHeroTimer();
 }
 
@@ -457,6 +463,14 @@ if (tabEls.length) {
    NEWS & CORPORATE (RECRUIT / IR) DIALOG HANDLERS
    ========================================================================== */
 const newsItemsData = {
+  launch: {
+    title: "스페이스 가디언즈 전격 출시!",
+    meta: "정식 출시 · 2026.12.02",
+    description: "스페이스 가디언즈가 2026년 12월 2일 정식 출시되었습니다! 앱 다운로드 후 접속하면 비로그인 플레이어를 포함해 500샤드를 지급합니다. 2026년 12월 31일까지 게임에 로그인하면 고양이 파일럿도 받을 수 있습니다.",
+    note: "500샤드: 앱 다운로드 후 접속 시 지급(비로그인 포함). 고양이 파일럿: 2026년 12월 내 로그인 시 지급.",
+    download: true,
+    image: "assets/space-guardians.png?v=20261106v32"
+  },
   news1: {
     title: "몰몰게임즈(MOLMOL GAMES) 공식 브랜드 사이트 오픈 안내",
     meta: "NOTICE · 2026.10",
@@ -491,6 +505,7 @@ const corpItemsData = {
 };
 
 function openCustomDialog(item, keyClass) {
+  document.querySelector("#dialog-download").hidden = !item.download;
   document.querySelector("#dialog-title").textContent = item.title;
   document.querySelector("#dialog-meta").textContent = item.meta;
   document.querySelector("#dialog-description").textContent = item.description;

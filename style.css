@@ -1897,3 +1897,32 @@ dialog.contact-dialog { width:min(460px, calc(100vw - 32px)); overflow:visible; 
 @media (max-width:600px){ .contact-body { padding:36px 20px 24px; } .contact-body h2 { font-size:22px; } .contact-row a { font-size:15px; } }
 
 /* v29: space guardians new key art crop */
+
+/* Space Guardians launch — 2026-12-02 */
+.status.released{color:#087553;font-weight:800}
+.status.released i{background:#08a875}
+.game-grid .game-info{flex-wrap:wrap;gap:18px}
+.game-grid .text-button{flex-shrink:0;min-width:150px}
+.launch-news .news-thumb::after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,rgba(3,12,37,.92))}
+.launch-news-caption{position:absolute;bottom:24px;left:24px;z-index:1;color:white;font-family:var(--font-ko-title);font-size:16px;line-height:1.5}
+.launch-news-caption strong{font-size:32px;letter-spacing:-1px}
+.launch-news .news-badge{background:#1764c0;font-size:14px;letter-spacing:0;z-index:1}
+@media(max-width:600px){.game-grid .text-button{min-width:140px}.launch-news-caption{bottom:20px;left:20px}}
+
+#dialog-download[hidden]{display:none}
+#dialog-download{margin:12px 12px 12px 0;font-size:14px}
+.launch-event{display:grid;grid-template-columns:1fr 1.25fr;gap:56px;background:linear-gradient(120deg,#e6f4ff,#f2f0ff);border-block:1px solid var(--line-sky)}
+.launch-event-heading .eyebrow{font-size:14px;color:var(--sky-deep)}
+.launch-event-heading>p:last-child{font-size:16px;line-height:1.8;color:var(--ink-slate);margin-top:24px}
+.launch-rewards{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-content:center}
+.launch-reward{padding:28px 24px;border:1px solid #b9d8f0;border-radius:24px;background:#ffffffcc}
+.reward-label{display:inline-block;color:#266f99;font-size:14px;font-weight:700}
+.launch-reward h3{font-size:26px;margin:20px 0 12px;line-height:1.3}
+.launch-reward h3 strong{font-size:50px;color:#1674b9;font-family:var(--font-en-display)}
+.launch-reward p{font-size:16px;line-height:1.7;color:var(--ink-slate);margin:0}
+.pilot-reward{border-color:#c8c4ed;background:#fbf9ff}
+.pilot-reward h3{color:#6250a0;padding:13px 0}
+.launch-rewards>.button{grid-column:1/-1;justify-self:start;font-size:16px;white-space:normal;text-align:center}
+.hero-actions>.button{white-space:normal;text-align:center}
+@media(max-width:900px){.launch-event{grid-template-columns:1fr;gap:28px}}
+@media(max-width:600px){.launch-rewards{grid-template-columns:1fr;gap:14px}.launch-reward{padding:24px}.launch-reward h3{margin-top:12px}.pilot-reward h3{padding:0}.launch-rewards>.button{width:100%;font-size:14px;padding-inline:18px}.hero-actions>.button{font-size:14px;gap:16px}}
