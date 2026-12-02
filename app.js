@@ -271,7 +271,7 @@ let dialogCanvas = null;
 
 document.querySelectorAll('[data-game]').forEach(button =>
   button.addEventListener('click', event => {
-    if (button.dataset.game === 'space') return;
+    if (button.dataset.game === 'space' || button.dataset.game === 'lineup') return;
     event.preventDefault();
     document.querySelector('#dialog-download').hidden = true;
     lastTrigger = button;
@@ -382,6 +382,7 @@ const pillTitle = document.querySelector("#hero-pill-title");
 const pillTag = document.querySelector("#hero-pill-tag");
 const heroSubcopy = document.querySelector("#hero-subcopy");
 const heroQuickBtn = document.querySelector("#hero-quick-btn");
+const heroPrimaryBtn = document.querySelector("#hero-primary-btn");
 
 let currentHeroSlide = 0;
 let heroSlideTimer = null;
@@ -410,6 +411,12 @@ function setHeroSlide(idx) {
     if (pillTitle) pillTitle.textContent = d.title;
     if (pillTag) pillTag.textContent = d.tag;
     if (heroSubcopy) heroSubcopy.innerHTML = d.subcopy;
+    if (heroPrimaryBtn) {
+      heroPrimaryBtn.dataset.game = d.quickGame === "studio" ? "lineup" : d.quickGame;
+      heroPrimaryBtn.href = d.quickGame === "space" ? SPACE_DOWNLOAD_URL : "#games";
+      const label = d.quickGame === "space" ? "스페이스 가디언즈 다운로드" : d.quickGame === "sword" ? "초검행 게임 알아보기" : "전체 게임 알아보기";
+      heroPrimaryBtn.innerHTML = label + ' <span>↗</span>';
+    }
     if (heroQuickBtn) {
       heroQuickBtn.dataset.game = d.quickGame;
       heroQuickBtn.href = d.quickGame === "space" ? SPACE_DOWNLOAD_URL : d.quickGame === "studio" ? "#studio" : "#games";
