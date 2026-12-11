@@ -13,7 +13,7 @@
     <path d="M424 260 H467 Q496 260 496 289 V445 Q496 455 507 455 H655 Q684 455 684 484 V525 Q684 554 655 554 H424 Q395 554 395 525 V289 Q395 260 424 260Z"/>
   </g>
 </defs>
-<g fill="#050505" transform="translate(182.5 68)">
+<g id="logo-symbol" fill="#050505" transform="translate(182.5 76.23720608575383) scale(1 0.9702627939142462)">
   <g id="arch-row" transform="translate(3 0) scale(0.949898442789438 1)"><use href="#arch-pair"/><use href="#arch-pair" x="722"/></g>
   <g id="letter-row"><use href="#mol"/><use href="#mol" x="722"/></g>
 </g>
