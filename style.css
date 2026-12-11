@@ -1929,7 +1929,7 @@ dialog.contact-dialog { width:min(460px, calc(100vw - 32px)); overflow:visible; 
 .brand .brand-name{order:1;display:flex;flex-direction:column;font-size:20px;line-height:22px;letter-spacing:-.5px}
 .brand .brand-name small{font-size:7px;letter-spacing:.8px;line-height:8px;margin-top:1px;color:var(--sky-deep)}
 .brand .logo-crop{order:2;width:76px;height:38px;margin:0 0 0 -1px}
-.brand .logo-crop img{image-rendering:-webkit-optimize-contrast}
+.brand .logo-crop img{image-rendering:auto}
 @media(max-width:640px){
   header .brand,.brand{gap:0}
   .brand .brand-name{font-size:16px;line-height:18px}
