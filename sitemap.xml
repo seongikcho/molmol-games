@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://seongikcho.github.io/molmol-games/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -16,7 +16,7 @@
     </image:image>
     <image:image>
       <image:loc>https://seongikcho.github.io/molmol-games/assets/earth.svg</image:loc>
-      <image:title>더 어스 (The Earth) — 몰몰게임즈</image:title>
+      <image:title>디 어스 (The Earth) — 몰몰게임즈</image:title>
     </image:image>
     <image:image>
       <image:loc>https://seongikcho.github.io/molmol-games/assets/logo-molmol.png</image:loc>

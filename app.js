@@ -1,5 +1,12 @@
 const SPACE_DOWNLOAD_URL = "https://play.google.com/store/apps/details?id=com.tailcrash.play&hl=ko";
 const games = {
+  her: {
+    title: 'HER · 회색지대',
+    meta: 'HER / ORIGINAL IP / 오리지널 IP 개발 중',
+    image: 'assets/her-title.svg',
+    description: '회색지대에도, 이야기는 살아 있다. HER는 회색지대의 세계관과 인물, 디소더와 그 안에 남겨진 이야기를 구축하는 몰몰게임즈의 오리지널 IP 개발 프로젝트입니다.',
+    note: '세계관·캐릭터·스토리를 중심으로 개발 중인 오리지널 IP입니다. 구체적인 공개 형식과 일정은 추후 안내합니다.'
+  },
   space: {
     title: '스페이스 가디언즈',
     meta: 'SPACE GUARDIANS / 정식 출시 · 2026.12.02',
@@ -15,7 +22,7 @@ const games = {
     note: '현재 개발 중입니다. 게임 상세 정보와 출시 일정은 추후 공개합니다.'
   },
   earth: {
-    title: '더 어스 · The Earth',
+    title: '디 어스 · The Earth',
     meta: 'THE EARTH / AR · VR / 개발 예정',
     image: 'assets/earth.svg',
     description: '현실과 가상 사이, 새로운 플레이의 가능성. AR/VR을 기반으로 기획하는 몰몰게임즈의 다음 프로젝트입니다.',
@@ -481,7 +488,7 @@ const newsItemsData = {
   news1: {
     title: "몰몰게임즈(MOLMOL GAMES) 공식 브랜드 사이트 오픈 안내",
     meta: "NOTICE · 2026.10",
-    description: "‘몰몰하게, 제대로.’ 몰몰게임즈가 대표 라인업 3종(스페이스 가디언즈, 초검행, 더 어스)과 스튜디오 소식을 담은 공식 웹사이트를 오픈했습니다.",
+    description: "‘몰몰하게, 제대로.’ 몰몰게임즈가 대표 라인업 3종(스페이스 가디언즈, 초검행, 디 어스)과 스튜디오 소식을 담은 공식 웹사이트를 오픈했습니다.",
     note: "카테고리: 공지사항 / 몰몰게임즈 사이트 오픈",
     image: "assets/hero-studio.jpg?v=20261106v32"
   },
@@ -493,10 +500,10 @@ const newsItemsData = {
     image: "assets/space-guardians.png?v=20261106v32"
   },
   news3: {
-    title: "차세대 AR/VR 프로젝트 ‘더 어스(The Earth)’ R&D 착수",
+    title: "차세대 AR/VR 프로젝트 ‘디 어스(The Earth)’ R&D 착수",
     meta: "R&D · 2026.10",
-    description: "화면 너머 더 넓은 세계를 향해 나아가는 몰몰게임즈의 차세대 AR/VR 프로젝트 ‘더 어스(The Earth)’가 핵심 공간 인터랙션 기술 R&D에 착수했습니다.",
-    note: "카테고리: 신규 프로젝트 / 더 어스 R&D 착수",
+    description: "화면 너머 더 넓은 세계를 향해 나아가는 몰몰게임즈의 차세대 AR/VR 프로젝트 ‘디 어스(The Earth)’가 핵심 공간 인터랙션 기술 R&D에 착수했습니다.",
+    note: "카테고리: 신규 프로젝트 / 디 어스 R&D 착수",
     image: "assets/earth-texture.jpg?v=20261106v32"
   }
 };
