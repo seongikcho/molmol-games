@@ -1921,3 +1921,5 @@ dialog.contact-dialog { width:min(460px, calc(100vw - 32px)); overflow:visible; 
 .hero-actions>.button{white-space:normal;text-align:center}
 @media(max-width:900px){.launch-event{grid-template-columns:1fr;gap:28px}}
 @media(max-width:600px){.launch-rewards{grid-template-columns:1fr;gap:14px}.launch-reward{padding:24px}.launch-reward h3{margin-top:12px}.pilot-reward h3{padding:0}.launch-rewards>.button{width:100%;font-size:14px;padding-inline:18px}.hero-actions>.button{font-size:14px;gap:16px}}
+
+@media(max-width:640px){header .brand{font-size:16px;gap:8px}header .logo-crop{width:64px;height:32px}header .brand small{letter-spacing:1.3px}header nav{gap:14px}header nav a{white-space:nowrap}}
