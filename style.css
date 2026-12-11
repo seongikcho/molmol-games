@@ -1923,3 +1923,7 @@ dialog.contact-dialog { width:min(460px, calc(100vw - 32px)); overflow:visible; 
 @media(max-width:600px){.launch-rewards{grid-template-columns:1fr;gap:14px}.launch-reward{padding:24px}.launch-reward h3{margin-top:12px}.pilot-reward h3{padding:0}.launch-rewards>.button{width:100%;font-size:14px;padding-inline:18px}.hero-actions>.button{font-size:14px;gap:16px}}
 
 @media(max-width:640px){header .brand{font-size:16px;gap:2px}header .logo-crop{width:56px;height:28px}header .brand small{letter-spacing:1.3px}header nav{gap:14px}header nav a{white-space:nowrap}}
+
+/* Align the supplied logo’s transparent edge with the wordmark. */
+.brand{gap:0}.brand .logo-crop{margin-right:-5px}.brand small{letter-spacing:1.5px;color:var(--ink-slate)}
+@media(max-width:640px){header .brand,.brand{gap:0}.brand .logo-crop{margin-right:-3px}}
