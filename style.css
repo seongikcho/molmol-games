@@ -1936,3 +1936,7 @@ dialog.contact-dialog { width:min(460px, calc(100vw - 32px)); overflow:visible; 
   header .brand .brand-name small,.brand .brand-name small{font-size:6px;letter-spacing:.45px;line-height:7px;margin-top:1px}
   header .brand .logo-crop,.brand .logo-crop{width:60px;height:30px;margin-left:-1px}
 }
+
+/* Distribute the English letters across the Korean name width. */
+.brand .brand-name{position:relative;padding-bottom:9px}.brand .brand-name .brand-english{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-between;letter-spacing:0;margin:0;white-space:nowrap}
+@media(max-width:640px){.brand .brand-name{padding-bottom:8px}header .brand .brand-name .brand-english{letter-spacing:0;margin:0}}
