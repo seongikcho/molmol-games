@@ -1,12 +1,5 @@
 const SPACE_DOWNLOAD_URL = "https://play.google.com/store/apps/details?id=com.tailcrash.play&hl=ko";
 const games = {
-  her: {
-    title: 'HER · 회색지대',
-    meta: 'HER / ORIGINAL IP / 오리지널 IP 개발 중',
-    image: 'assets/her-title.svg',
-    description: '회색지대에도, 이야기는 살아 있다. HER는 회색지대의 세계관과 인물, 디소더와 그 안에 남겨진 이야기를 구축하는 몰몰게임즈의 오리지널 IP 개발 프로젝트입니다.',
-    note: '세계관·캐릭터·스토리를 중심으로 개발 중인 오리지널 IP입니다. 구체적인 공개 형식과 일정은 추후 안내합니다.'
-  },
   space: {
     title: '스페이스 가디언즈',
     meta: 'SPACE GUARDIANS / 정식 출시 · 2026.12.02',
@@ -477,6 +470,14 @@ if (tabEls.length) {
    NEWS & CORPORATE (RECRUIT / IR) DIALOG HANDLERS
    ========================================================================== */
 const newsItemsData = {
+  her: {
+    title: 'HER · 회색지대, 오리지널 IP 개발 소식',
+    meta: 'ORIGINAL IP · 2026.12.11',
+    image: 'assets/her-title.svg',
+    description: '회색지대에도, 이야기는 살아 있다. HER는 회색지대의 세계관과 인물, 디소더와 그 안에 남겨진 이야기를 구축하는 몰몰게임즈의 오리지널 IP 개발 프로젝트입니다.',
+    note: '세계관·캐릭터·스토리를 중심으로 개발 중인 오리지널 IP입니다. 구체적인 공개 형식과 일정은 추후 안내합니다.'
+  },
+
   launch: {
     title: "스페이스 가디언즈 전격 출시!",
     meta: "정식 출시 · 2026.12.02",

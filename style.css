@@ -1926,6 +1926,3 @@ dialog.contact-dialog { width:min(460px, calc(100vw - 32px)); overflow:visible; 
 .hero-actions>.button{white-space:normal;text-align:center}
 @media(max-width:900px){.launch-event{grid-template-columns:1fr;gap:28px}}
 @media(max-width:600px){.launch-rewards{grid-template-columns:1fr;gap:14px}.launch-reward{padding:24px}.launch-reward h3{margin-top:12px}.pilot-reward h3{padding:0}.launch-rewards>.button{width:100%;font-size:14px;padding-inline:18px}.hero-actions>.button{font-size:14px;gap:16px}}
-
-/* Original IP project */
-.her-project{margin-top:48px}.her-art{aspect-ratio:20/9;background:#171b25}.her-art .art-label{color:#fff;background:rgba(10,14,22,.65)}.her-project .game-info{flex-wrap:wrap;gap:20px}@media(max-width:640px){.her-project{margin-top:30px}.her-art{aspect-ratio:4/3}}
