@@ -1927,3 +1927,6 @@ dialog.contact-dialog { width:min(460px, calc(100vw - 32px)); overflow:visible; 
 /* Compact brand lockup: one symbol and one Korean name. */
 .brand{gap:3px}.brand .logo-crop{margin-right:0}.brand-name{font-size:20px;line-height:1.2;letter-spacing:-.5px}
 @media(max-width:640px){header .brand,.brand{gap:3px}.brand-name{font-size:16px}}
+
+/* Company name first, original logo second. */
+.brand .brand-name{order:1}.brand .logo-crop{order:2}
