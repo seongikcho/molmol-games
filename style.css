@@ -1930,3 +1930,7 @@ dialog.contact-dialog { width:min(460px, calc(100vw - 32px)); overflow:visible; 
 
 /* Company name first, original logo second. */
 .brand .brand-name{order:1}.brand .logo-crop{order:2}
+
+/* Keep the English subtitle within the Korean wordmark width. */
+.brand .brand-name small{font-size:7px;letter-spacing:.8px;line-height:1.2;margin-top:4px}.brand .logo-crop img{image-rendering:-webkit-optimize-contrast}
+@media(max-width:640px){header .brand .brand-name small,.brand .brand-name small{font-size:6px;letter-spacing:.45px;margin-top:3px}}
