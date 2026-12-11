@@ -1924,13 +1924,15 @@ dialog.contact-dialog { width:min(460px, calc(100vw - 32px)); overflow:visible; 
 
 @media(max-width:640px){header .brand{font-size:16px;gap:2px}header .logo-crop{width:56px;height:28px}header .brand small{letter-spacing:1.3px}header nav{gap:14px}header nav a{white-space:nowrap}}
 
-/* Compact brand lockup: one symbol and one Korean name. */
-.brand{gap:3px}.brand .logo-crop{margin-right:0}.brand-name{font-size:20px;line-height:1.2;letter-spacing:-.5px}
-@media(max-width:640px){header .brand,.brand{gap:3px}.brand-name{font-size:16px}}
-
-/* Company name first, original logo second. */
-.brand .brand-name{order:1}.brand .logo-crop{order:2}
-
-/* Keep the English subtitle within the Korean wordmark width. */
-.brand .brand-name small{font-size:7px;letter-spacing:.8px;line-height:1.2;margin-top:4px}.brand .logo-crop img{image-rendering:-webkit-optimize-contrast}
-@media(max-width:640px){header .brand .brand-name small,.brand .brand-name small{font-size:6px;letter-spacing:.45px;margin-top:3px}}
+/* Unified company-name and original-logo lockup. */
+.brand{gap:0;align-items:center}
+.brand .brand-name{order:1;display:flex;flex-direction:column;font-size:20px;line-height:22px;letter-spacing:-.5px}
+.brand .brand-name small{font-size:7px;letter-spacing:.8px;line-height:8px;margin-top:1px;color:var(--sky-deep)}
+.brand .logo-crop{order:2;width:76px;height:38px;margin:0 0 0 -1px}
+.brand .logo-crop img{image-rendering:-webkit-optimize-contrast}
+@media(max-width:640px){
+  header .brand,.brand{gap:0}
+  .brand .brand-name{font-size:16px;line-height:18px}
+  header .brand .brand-name small,.brand .brand-name small{font-size:6px;letter-spacing:.45px;line-height:7px;margin-top:1px}
+  header .brand .logo-crop,.brand .logo-crop{width:60px;height:30px;margin-left:-1px}
+}
