@@ -1443,7 +1443,8 @@ dialog::backdrop {
 
   .brand small { font-size: 7px; }
   nav { gap: 20px; font-size: 13px; }
-  nav .nav-cta { display: none; }
+  nav .nav-cta { display:inline-flex; align-items:center; padding:9px 10px; box-shadow:2px 2px 0 var(--ink); }
+  nav .nav-cta > span { margin-left:4px; font-size:13px; }
   .hero { padding: 22px 6% 0; min-height: auto; }
   .edition { display: none; }
   .hero-top .eyebrow { font-size: 9px; }
@@ -1818,7 +1819,8 @@ dialog::backdrop {
 /* Mobile hero tab bar: compact 3-up tabs that fit the viewport (v25) */
 @media (max-width: 600px) {
   .hero-bottom { height: auto; min-height: 64px; margin: 0 -6%; padding: 6px 4%; gap: 0; }
-  .hero-slogan-left, .hero-bottom .scroll-down-indicator { display: none; }
+  .hero-slogan-left, .hero-bottom .scroll-text { display:none; }
+  .hero-bottom .scroll-down-indicator { flex:0 0 34px; justify-content:center; min-height:44px; }
   .hero-tabs { flex: 1 1 100%; width: 100%; max-width: none; min-width: 0; gap: 4px; justify-content: space-between; }
   .hero-tab { flex: 1 1 0; min-width: 0; padding: 8px 6px 9px; gap: 2px; }
   .hero-tab .tab-head { flex-direction: column; align-items: flex-start; gap: 1px; min-width: 0; }
@@ -1940,3 +1942,15 @@ dialog.contact-dialog { width:min(460px, calc(100vw - 32px)); overflow:visible; 
 /* Distribute the English letters across the Korean name width. */
 .brand .brand-name{position:relative;padding-bottom:9px}.brand .brand-name .brand-english{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-between;letter-spacing:0;margin:0;white-space:nowrap}
 @media(max-width:640px){.brand .brand-name{padding-bottom:8px}header .brand .brand-name .brand-english{letter-spacing:0;margin:0}}
+
+@media(max-width:640px){
+ header{padding-inline:3%}
+ header nav{gap:clamp(8px, 2.5vw, 14px)}
+ header nav a{display:inline-flex;align-items:center;min-height:40px}
+ header nav .nav-cta{padding:6px 8px}
+ header nav a>span{margin-left:3px}
+}
+@media(max-width:374px){
+ header{flex-wrap:wrap;height:auto;justify-content:center;padding-block:7px}
+ header nav{width:100%;justify-content:space-evenly}
+}
