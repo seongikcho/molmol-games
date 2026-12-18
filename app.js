@@ -10,7 +10,7 @@ const games = {
   sword: {
     title: '초검행',
     meta: '초검행 / 무협 / 개발 중',
-    image: 'assets/chogeomhaeng.png?v=20261106v32',
+    image: 'assets/hwarin-1118.png',
     description: '소녀. 그리고 강호. 첫 검으로 시작하는 강호의 여정, 몰몰게임즈가 준비하는 새로운 무협 게임 초검행을 만나보세요.',
     note: '현재 개발 중입니다. 게임 상세 정보와 출시 일정은 추후 공개합니다.'
   },

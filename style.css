@@ -953,10 +953,9 @@ h3 {
 }
 
 .sword-art > img {
-  object-fit: contain;
-  padding: 16px;
-  background: #ffffff;
-  filter: contrast(1.08);
+  object-fit: cover;
+  object-position: 68% 25%;
+  padding: 0;
 }
 
 .sword-art .art-label {
@@ -1356,9 +1355,9 @@ dialog::backdrop {
 }
 
 #dialog-art.sword img {
-  object-fit: contain;
-  padding: 20px;
-  background: #ffffff;
+  object-fit: cover;
+  object-position: 68% 25%;
+  padding: 0;
 }
 
 #dialog-art.earth {
